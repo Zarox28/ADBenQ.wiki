@@ -49,7 +49,7 @@ View detailed information about your TV, such as name, model, android version an
 ---
 
 ### 8. Screen Resolution  
-Change or reset the screen resolution of your TV with a single click.
+Get, set or reset the screen resolution of your TV with a single click.
 ![Screen Resolution](https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/screen_resolution.png)
 
 ---
@@ -61,7 +61,7 @@ Toggle the display of your TV on or off with a single click.
 ---
 
 ### 10. Battery Status  
-Check, set or reset the battery percentage of your connected TV.
+Get, set or reset the battery percentage of your connected TV.
 ![Battery Status](https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/battery.png)
 
 ---
