@@ -1,5 +1,3 @@
----
-
 <div align="center">
 	<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/readme/icon.png" width="100" alt="ADBenQ Logo"/>
 </div>
