@@ -1,6 +1,7 @@
 # General Tab 🛠️
 
-The **General Tab** is the core control center of ADBenQ, where you can manage the essential features of your BenQ TV. Below is a list of functionalities available in this tab, along with a brief explanation of each and a corresponding screenshot.
+The **General Tab** serves as the central hub of ADBenQ, providing a range of essential features to help you manage your BenQ TV with ease.
+Below, you'll find an overview of each feature available in this tab, along with corresponding screenshots for better understanding.
 
 ---
 
@@ -27,8 +28,8 @@ Take a screenshot of your TV's current display and save it to your computer.
 
 ---
 
-### 4. Refresh Connection  
-Refresh the UI to ensure the values displayed are up-to-date.
+### 4. Refresh UI  
+Ensure that all displayed information is up-to-date by refreshing the UI with a single click.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/refresh.png" alt="Refresh button" width="600"/>
 
@@ -55,43 +56,37 @@ View detailed information about your TV, such as name, model, android version an
 
 ---
 
-### 8. Screen Resolution  
-Get, set or reset the screen resolution of your TV with a single click.
+### 8. Screen
+Get, set, or reset your TV's screen resolution effortlessly. Toggle your display settings with a simple click.
 
-<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screen_resolution.png" alt="Resolution controls" width="600"/>
-
----
-
-### 9. Toggle Display
-Toggle the display of your TV on or off with a single click.
-
-<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/display.png" alt="Display toggle" width="600"/>
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screen.png" alt="Screen controls" width="600"/>
 
 ---
 
-### 10. Battery Status  
-Get, set or reset the battery percentage of your connected TV.
+### 9. Battery Status  
+Monitor the battery percentage of your connected TV. Reset or set the battery level as needed.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/battery.png" alt="Battery status" width="600"/>
 
 ---
 
-### 11. Open Link
+### 10. Open Link
 Open a link on your TV's browser directly from the app.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/link.png" alt="Link opener" width="600"/>
 
 ---
 
-### 12. Adjust Brightness  
+### 11. Adjust Brightness  
 Control your TV's screen brightness directly from the app.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/brightness.png" alt="Brightness control" width="600"/>
 
 ---
 
-### 13. Volume Control  
-Increase or decrease the volume of your TV with ease.  
+### 12. Volume Control  
+Easily adjust your TV's volume with a user-friendly slider.
+Choose whether to display or hide the volume slider on the screen.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/volume.png" alt="Volume control" width="600"/>
 
