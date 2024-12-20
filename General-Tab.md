@@ -21,59 +21,59 @@ Easily disconnect ADBenQ from your TV when you're done controlling it by clickin
 
 ---
 
-### 3. Screenshot  
+### 3. Turn off TV
+Power off your TV with a single click using the `Turn Off` button.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/turn_off.png" alt="Turn off button" width="600"/>
+
+---
+
+### 4. Reboot TV
+Restart your TV by clicking the `Reboot` button.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/reboot.png" alt="Reboot button" width="600"/>
+
+---
+
+### 5. Screenshot  
 Take a screenshot of your TV's current display and save it to your computer.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screenshot.png" alt="Screenshot tool" width="600"/>
 
 ---
 
-### 4. Refresh UI  
-Ensure that all displayed information is up-to-date by refreshing the UI with a single click.
-
-<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/refresh.png" alt="Refresh button" width="600"/>
-
----
-
-### 5. Open SCRCPY  
+### 6. Open SCRCPY  
 Launch SCRCPY directly from ADBenQ to mirror your TV's screen.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/scrcpy.png" alt="SCRCPY launcher" width="600"/>
 
 ---
 
-### 6. Open Settings  
+### 7. Open Settings  
 Access the settings menu of connected TV.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/settings.png" alt="Settings menu" width="600"/>
 
 ---
 
-### 7. Display Information  
+### 8. Display Information  
 View detailed information about your TV, such as name, model, android version and screen resolution.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/informations.png" alt="Info display" width="600"/>
 
 ---
 
-### 8. Screen
+### 9. Screen
 Get, set, or reset your TV's screen resolution effortlessly. Toggle your display settings with a simple click.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screen.png" alt="Screen controls" width="600"/>
 
 ---
 
-### 9. Battery Status  
+### 10. Battery Status  
 Monitor the battery percentage of your connected TV. Reset or set the battery level as needed.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/battery.png" alt="Battery status" width="600"/>
-
----
-
-### 10. Open Link
-Open a link on your TV's browser directly from the app.
-
-<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/link.png" alt="Link opener" width="600"/>
 
 ---
 
