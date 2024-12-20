@@ -5,86 +5,84 @@ Below, you'll find an overview of each feature available in this tab, along with
 
 ---
 
-## Features and Screenshots 📸
-
-### 1. Connect to TV 📶
+## 1. Connect to TV 📶
 Enter the IP address of your BenQ TV and click the `Connect` button to establish a connection.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/connect.png" alt="Connect interface" width="600"/>
 
 ---
 
-### 2. Disconnect from TV ❌
+## 2. Disconnect from TV ❌
 Easily disconnect ADBenQ from your TV when you're done controlling it by clicking the `Disconnect` button.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/disconnect.png" alt="Disconnect button" width="600"/>
 
 ---
 
-### 3. Turn off TV 📴
+## 3. Turn off TV 📴
 Power off your TV with a single click using the `Turn Off` button.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/turn_off.png" alt="Turn off button" width="600"/>
 
 ---
 
-### 4. Reboot TV 🔄
+## 4. Reboot TV 🔄
 Restart your TV by clicking the `Reboot` button.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/reboot.png" alt="Reboot button" width="600"/>
 
 ---
 
-### 5. Screenshot 📷
+## 5. Screenshot 📷
 Take a screenshot of your TV's current display and save it to your computer.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screenshot.png" alt="Screenshot tool" width="600"/>
 
 ---
 
-### 6. Open SCRCPY 📺 
+## 6. Open SCRCPY 📺 
 Launch SCRCPY directly from ADBenQ to mirror your TV's screen.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/scrcpy.png" alt="SCRCPY launcher" width="600"/>
 
 ---
 
-### 7. Open Settings 🛠️
+## 7. Open Settings 🛠️
 Access the settings menu of connected TV.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/settings.png" alt="Settings menu" width="600"/>
 
 ---
 
-### 8. Display Information 📊
+## 8. Display Information 📊
 View detailed information about your TV, such as name, model, android version and screen resolution.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/informations.png" alt="Info display" width="600"/>
 
 ---
 
-### 9. Screen 🖥️
+## 9. Screen 🖥️
 Get, set, or reset your TV's screen resolution effortlessly. Toggle your display settings with a simple click.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/screen.png" alt="Screen controls" width="600"/>
 
 ---
 
-### 10. Battery Status 🔋
+## 10. Battery Status 🔋
 Monitor the battery percentage of your connected TV. Reset or set the battery level as needed.
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/battery.png" alt="Battery status" width="600"/>
 
 ---
 
-### 11. Adjust Brightness 💡
+## 11. Adjust Brightness 💡
 Control your TV's screen brightness directly from the app.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/general_tab/brightness.png" alt="Brightness control" width="600"/>
 
 ---
 
-### 12. Volume Control 🔊
+## 12. Volume Control 🔊
 Easily adjust your TV's volume with a user-friendly slider.
 Choose whether to display or hide the volume slider on the screen.
 
