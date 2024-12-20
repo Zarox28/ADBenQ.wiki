@@ -51,3 +51,10 @@ Press the **Back** button to return to the previous screen.
 Press the **Pause/Play** button to toggle playback on your TV.  
 
 <img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/media_tab/pause.png" alt="Pause/Play" width="600"/>
+
+---
+
+## 8. Open Link 🌐
+Enter the URL of the website you want to open on your TV and press the **Open** button to navigate to the website.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/media_tab/link.png" alt="Open Link" width="600"/>
