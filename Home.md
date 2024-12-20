@@ -4,7 +4,34 @@ Welcome to the **ADBenQ** documentation Wiki! This is your ultimate guide to mas
 
 With this Wiki, you'll explore:  
 - How to set up and use ADBenQ effectively.  
-- A detailed breakdown of each feature and functionality. 
+- A detailed breakdown of each feature and functionality.
+
+---
+
+## Main Window
+
+Here's a quick overview of the common features across all tabs.
+
+### 1. State Indicator 🟢
+Displays the current connection state of the TV.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/state.png" width="400"/>
+
+---
+
+### 2. Log Output 📜
+Displays the log output of the ADBenQ application.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/log.png" width="400"/>
+
+---
+
+### 3. Refresh Button 🔄
+Ensure that all displayed information is up-to-date by refreshing the UI with a single click.
+
+<img src="https://github.com/Zarox28/ADBenQ/blob/main/.github/wiki/refresh.png" width="400"/>
+
+---
 
 ## Ready to get started?  
 
